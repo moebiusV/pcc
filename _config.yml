@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings: the front page is README.md
+title: pcc
+description: "PCC: the Portable C Compiler, PDP-11 focus"
+theme: jekyll-theme-cayman
+show_downloads: false
+markdown: kramdown
+kramdown:
+  parse_block_html: true
